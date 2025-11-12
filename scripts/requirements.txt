@@ -1,0 +1,37 @@
+# Requirements for Markdown to PDF Converter
+# ==========================================
+# Install with: pip install -r requirements.txt
+
+# Core markdown processing
+# Converts markdown syntax to HTML
+markdown>=3.5.0
+
+# PDF generation from HTML/CSS
+# WeasyPrint is a smart solution for rendering HTML/CSS to PDF
+weasyprint>=60.0
+
+# Syntax highlighting for code blocks
+# Provides beautiful color schemes for code
+pygments>=2.17.0
+
+# Additional dependencies for WeasyPrint
+# (These may be automatically installed with weasyprint, but listing explicitly)
+
+# CSS parsing
+tinycss2>=1.2.0
+
+# HTML parsing
+html5lib>=1.1
+
+# Font handling
+pycairo>=1.25.0
+
+# SVG support (optional, but recommended for better rendering)
+cairocffi>=1.6.0
+
+# Image handling
+pillow>=10.0.0
+
+# For better text handling
+cffi>=1.16.0
+
